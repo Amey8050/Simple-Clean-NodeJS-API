@@ -1,0 +1,16 @@
+{
+  "name": "api-simple",
+  "version": "1.0.0",
+  "description": "Simple API to know more how to build a backend with NodeJS",
+  "keywords": [
+    "Express",
+    "JS"
+  ],
+  "license": "MIT",
+  "author": "Amey-Patil",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
